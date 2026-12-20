@@ -2,6 +2,8 @@
 
 LiveQueue is a full-stack queue and appointment management web application for clinics, university administrative offices, banks, and service centres.
 
+##Live Website : https://livequeue-1.ai.studio
+
 ## Stack
 
 - **Frontend (`/frontend`)**: React.js (JSX), CSS3 / Tailwind CSS, React Router, Fetch API
