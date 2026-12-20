@@ -1,0 +1,38 @@
+from django.urls import path
+from .views import (
+    AnalyticsDashboardView,
+    MyTokensView,
+    QueueCallNextView,
+    QueueGenerateTokenView,
+    QueueHistoryView,
+    QueueListView,
+    QueuePauseView,
+    QueueResumeView,
+    QueueStatusView,
+    TokenCallView,
+    TokenCancelView,
+    TokenCompleteView,
+    TokenDetailView,
+    TokenRequeueView,
+    TokenSkipView,
+    TokenStartView,
+)
+
+urlpatterns = [
+    path("queues/", QueueListView.as_view(), name="queues-list"),
+    path("queues/history/", QueueHistoryView.as_view(), name="queues-history"),
+    path("queues/<int:pk>/status/", QueueStatusView.as_view(), name="queues-status"),
+    path("queues/<int:pk>/generate-token/", QueueGenerateTokenView.as_view(), name="queues-generate-token"),
+    path("queues/<int:pk>/call-next/", QueueCallNextView.as_view(), name="queues-call-next"),
+    path("queues/<int:pk>/pause/", QueuePauseView.as_view(), name="queues-pause"),
+    path("queues/<int:pk>/resume/", QueueResumeView.as_view(), name="queues-resume"),
+    path("tokens/mine/", MyTokensView.as_view(), name="tokens-mine"),
+    path("tokens/<int:pk>/", TokenDetailView.as_view(), name="tokens-detail"),
+    path("tokens/<int:pk>/call/", TokenCallView.as_view(), name="tokens-call"),
+    path("tokens/<int:pk>/start/", TokenStartView.as_view(), name="tokens-start"),
+    path("tokens/<int:pk>/skip/", TokenSkipView.as_view(), name="tokens-skip"),
+    path("tokens/<int:pk>/complete/", TokenCompleteView.as_view(), name="tokens-complete"),
+    path("tokens/<int:pk>/requeue/", TokenRequeueView.as_view(), name="tokens-requeue"),
+    path("tokens/<int:pk>/cancel/", TokenCancelView.as_view(), name="tokens-cancel"),
+    path("analytics/", AnalyticsDashboardView.as_view(), name="analytics-dashboard"),
+]

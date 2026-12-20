@@ -1,0 +1,6 @@
+{
+  "name": "LiveQueue",
+  "description": "Live queue and appointment management system built with React, Django REST Framework, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
